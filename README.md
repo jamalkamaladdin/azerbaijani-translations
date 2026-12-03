@@ -4,58 +4,53 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [langgenius/dify](https://github.com/langgenius/dify) | 162,313 | 26,795 |
-| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 162,106 | 4,359 |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 147,299 | 2,753 |
-| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 132,818 | 3,199 |
-| [2dust/v2rayN](https://github.com/2dust/v2rayN) | 121,978 | 3,439 |
-| [neovim/neovim](https://github.com/neovim/neovim) | 104,155 | 11,632 |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,071 | 17,189 |
-| [usememos/memos](https://github.com/usememos/memos) | 64,849 | 3,976 |
-| [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | 55,972 | 2,751 |
-| [umami-software/umami](https://github.com/umami-software/umami) | 40,544 | 1,811 |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162,339 | 26,795 |
+| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 162,185 | 4,359 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 147,343 | 2,753 |
+| [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | 132,916 | 3,199 |
+| [2dust/v2rayN](https://github.com/2dust/v2rayN) | 122,012 | 3,439 |
+| [neovim/neovim](https://github.com/neovim/neovim) | 104,164 | 11,632 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,084 | 17,189 |
+| [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | 55,973 | 2,751 |
+| [umami-software/umami](https://github.com/umami-software/umami) | 40,546 | 1,811 |
 | [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 34,945 | 2,098 |
-| [t8y2/dbx](https://github.com/t8y2/dbx) | 32,224 | 40,894 |
-| [transloadit/uppy](https://github.com/transloadit/uppy) | 31,098 | 702 |
-| [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | 28,538 | 1,464 |
-| [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) | 27,660 | 1,340 |
+| [t8y2/dbx](https://github.com/t8y2/dbx) | 32,280 | 40,894 |
+| [transloadit/uppy](https://github.com/transloadit/uppy) | 31,099 | 702 |
+| [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | 28,595 | 1,464 |
+| [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) | 27,662 | 1,340 |
 | [lissy93/dashy](https://github.com/lissy93/dashy) | 27,133 | 21 |
 | [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,274 | 128 |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,607 | 1,939 |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,610 | 1,939 |
 | [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) | 16,725 | 4,661 |
 | [faker-js/faker](https://github.com/faker-js/faker) | 15,571 | 2,106 |
-| [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | 15,204 | 16,487 |
-| [apexcharts/apexcharts.js](https://github.com/apexcharts/apexcharts.js) | 15,190 | 57 |
-| [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr) | 13,989 | 4,543 |
-| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,551 | 40,764 |
+| [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | 15,206 | 16,487 |
+| [Zettlr/Zettlr](https://github.com/Zettlr/Zettlr) | 13,990 | 4,543 |
+| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,554 | 40,764 |
 | [wenzhixin/bootstrap-table](https://github.com/wenzhixin/bootstrap-table) | 11,808 | 176 |
-| [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) | 10,612 | 5,888 |
-| [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | 9,957 | 6,240 |
-| [linuxserver/Heimdall](https://github.com/linuxserver/Heimdall) | 9,433 | 319 |
-| [WinMerge/winmerge](https://github.com/WinMerge/winmerge) | 9,431 | 6,655 |
-| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,201 | 33,637 |
-| [lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box) | 9,129 | 3,963 |
-| [ellite/Wallos](https://github.com/ellite/Wallos) | 8,944 | 1,927 |
+| [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) | 10,615 | 5,888 |
+| [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | 9,958 | 6,240 |
+| [WinMerge/winmerge](https://github.com/WinMerge/winmerge) | 9,432 | 6,655 |
+| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,205 | 33,637 |
+| [lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box) | 9,131 | 3,963 |
 | [jackocnr/intl-tel-input](https://github.com/jackocnr/intl-tel-input) | 8,262 | 392 |
-| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,240 | 14,274 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,012 | 3,825 |
-| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 7,958 | 5,838 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 7,894 | 1,249 |
+| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,245 | 14,274 |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,017 | 3,825 |
+| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 7,960 | 5,838 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 7,902 | 1,249 |
 | [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 6,996 | 9,488 |
-| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,745 | 839 |
-| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,596 | 6,397 |
+| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,746 | 839 |
+| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,597 | 6,397 |
 | [code-charity/youtube](https://github.com/code-charity/youtube) | 4,705 | 2,367 |
 | [home-sweet-gnome/dash-to-panel](https://github.com/home-sweet-gnome/dash-to-panel) | 4,485 | 1,477 |
 | [wojtekmaj/react-lifecycle-methods-diagram](https://github.com/wojtekmaj/react-lifecycle-methods-diagram) | 3,931 | 91 |
 | [filegator/filegator](https://github.com/filegator/filegator) | 3,096 | 175 |
 | [bensheldon/good_job](https://github.com/bensheldon/good_job) | 2,999 | 615 |
-| [alefragnani/vscode-project-manager](https://github.com/alefragnani/vscode-project-manager) | 2,715 | 1,605 |
 | [maplibre/maputnik](https://github.com/maplibre/maputnik) | 2,675 | 621 |
 | [reisxd/TizenTube](https://github.com/reisxd/TizenTube) | 2,630 | 680 |
 | [DirectoryLister/DirectoryLister](https://github.com/DirectoryLister/DirectoryLister) | 2,547 | 39 |
 | [alefragnani/vscode-bookmarks](https://github.com/alefragnani/vscode-bookmarks) | 2,206 | 1,440 |
 | [doctorhetfield-cmd/simpleui.koplugin](https://github.com/doctorhetfield-cmd/simpleui.koplugin) | 2,191 | 4,133 |
-| [shd101wyy/vscode-markdown-preview-enhanced](https://github.com/shd101wyy/vscode-markdown-preview-enhanced) | 2,130 | 1,939 |
+| [shd101wyy/vscode-markdown-preview-enhanced](https://github.com/shd101wyy/vscode-markdown-preview-enhanced) | 2,132 | 1,939 |
 | [OpenLoco/OpenLoco](https://github.com/OpenLoco/OpenLoco) | 1,983 | 6,635 |
 | [xdan/jodit](https://github.com/xdan/jodit) | 1,974 | 588 |
 | [WiVRn/WiVRn](https://github.com/WiVRn/WiVRn) | 1,898 | 2,004 |
@@ -64,14 +59,14 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 | [ifmeorg/ifme](https://github.com/ifmeorg/ifme) | 1,651 | 4,300 |
 | [lissy93/domain-locker](https://github.com/lissy93/domain-locker) | 1,575 | 874 |
 | [eddyizm/tempus](https://github.com/eddyizm/tempus) | 1,465 | 3,924 |
-| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,314 | 19,053 |
+| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,326 | 19,053 |
 | [Seafoam-Labs/Shelly-ALPM](https://github.com/Seafoam-Labs/Shelly-ALPM) | 1,308 | 1,893 |
 | [proginosko/LeechBlockNG](https://github.com/proginosko/LeechBlockNG) | 1,105 | 304 |
 | [apexcharts/Blazor-ApexCharts](https://github.com/apexcharts/Blazor-ApexCharts) | 1,054 | 57 |
 | [javedh-dev/tracktor](https://github.com/javedh-dev/tracktor) | 1,048 | 3,049 |
 | [ShadowBlip/OpenGamepadUI](https://github.com/ShadowBlip/OpenGamepadUI) | 1,013 | 586 |
 | [mpvRex/REX-Player](https://github.com/mpvRex/REX-Player) | 956 | 5,250 |
-| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 939 | 16,599 |
+| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 940 | 16,599 |
 | [Kesomannen/gale](https://github.com/Kesomannen/gale) | 876 | 2,108 |
 | [rustdesk/doc.rustdesk.com](https://github.com/rustdesk/doc.rustdesk.com) | 837 | 148 |
 | [atbc-org/Adaptive-Tab-Bar-Colour](https://github.com/atbc-org/Adaptive-Tab-Bar-Colour) | 832 | 726 |
@@ -90,7 +85,7 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 | [alefragnani/vscode-language-pascal](https://github.com/alefragnani/vscode-language-pascal) | 277 | 327 |
 | [vmkspv/lenspect](https://github.com/vmkspv/lenspect) | 205 | 580 |
 | [alefragnani/vscode-numbered-bookmarks](https://github.com/alefragnani/vscode-numbered-bookmarks) | 178 | 710 |
-| [Hotaro26/gabi](https://github.com/Hotaro26/gabi) | 119 | 302 |
+| [Hotaro26/gabi](https://github.com/Hotaro26/gabi) | 120 | 302 |
 | [geopython/GeoHealthCheck](https://github.com/geopython/GeoHealthCheck) | 94 | 408 |
 | [vmkspv/netsleuth](https://github.com/vmkspv/netsleuth) | 57 | 353 |
 | [alefragnani/vscode-separators](https://github.com/alefragnani/vscode-separators) | 55 | 645 |
@@ -101,7 +96,7 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 | [ChamesBont/compact-team-tracker-card](https://github.com/ChamesBont/compact-team-tracker-card) | 4 | 173 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-118 merged pull requests into 96 projects carrying 1,610,535 stars in total, 449,747 words of Azerbaijani.
+113 merged pull requests into 91 projects carrying 1,509,884 stars in total, 441,863 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
