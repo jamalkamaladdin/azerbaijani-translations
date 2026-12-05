@@ -4,62 +4,59 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 162,641 | 4,359 |
-| [langgenius/dify](https://github.com/langgenius/dify) | 162,455 | 26,795 |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 147,649 | 2,753 |
-| [2dust/v2rayN](https://github.com/2dust/v2rayN) | 122,188 | 3,439 |
-| [neovim/neovim](https://github.com/neovim/neovim) | 104,275 | 11,632 |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,186 | 17,189 |
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 34,961 | 130 |
-| [t8y2/dbx](https://github.com/t8y2/dbx) | 32,477 | 40,894 |
-| [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) | 27,681 | 1,340 |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,150 | 21 |
+| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 162,679 | 4,359 |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162,467 | 26,795 |
+| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 147,704 | 2,753 |
+| [2dust/v2rayN](https://github.com/2dust/v2rayN) | 122,207 | 3,439 |
+| [neovim/neovim](https://github.com/neovim/neovim) | 104,283 | 11,632 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,194 | 17,189 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 34,962 | 130 |
+| [t8y2/dbx](https://github.com/t8y2/dbx) | 32,481 | 40,894 |
+| [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) | 27,683 | 1,340 |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,153 | 21 |
 | [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,274 | 128 |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,626 | 1,939 |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,628 | 1,939 |
 | [faker-js/faker](https://github.com/faker-js/faker) | 15,574 | 1,647 |
-| [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | 15,230 | 16,487 |
-| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,560 | 40,764 |
-| [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) | 10,620 | 5,888 |
-| [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | 9,977 | 6,240 |
-| [WinMerge/winmerge](https://github.com/WinMerge/winmerge) | 9,440 | 6,655 |
-| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,219 | 33,637 |
-| [lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box) | 9,142 | 3,963 |
-| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,279 | 14,274 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,057 | 3,825 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,003 | 1,249 |
+| [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | 15,232 | 16,487 |
+| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,562 | 40,764 |
+| [mengxi-ream/read-frog](https://github.com/mengxi-ream/read-frog) | 10,622 | 5,888 |
+| [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | 9,981 | 6,240 |
+| [WinMerge/winmerge](https://github.com/WinMerge/winmerge) | 9,441 | 6,655 |
+| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,224 | 33,637 |
+| [lollipopkit/flutter_server_box](https://github.com/lollipopkit/flutter_server_box) | 9,144 | 3,963 |
+| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,287 | 14,274 |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,062 | 3,825 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,016 | 1,249 |
 | [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 7,975 | 5,838 |
-| [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 6,996 | 9,488 |
-| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,747 | 839 |
-| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,617 | 6,397 |
+| [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 6,997 | 9,488 |
+| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,748 | 839 |
+| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,618 | 6,397 |
 | [wojtekmaj/react-lifecycle-methods-diagram](https://github.com/wojtekmaj/react-lifecycle-methods-diagram) | 3,931 | 91 |
 | [filegator/filegator](https://github.com/filegator/filegator) | 3,094 | 175 |
 | [bensheldon/good_job](https://github.com/bensheldon/good_job) | 2,999 | 615 |
 | [reisxd/TizenTube](https://github.com/reisxd/TizenTube) | 2,637 | 680 |
-| [doctorhetfield-cmd/simpleui.koplugin](https://github.com/doctorhetfield-cmd/simpleui.koplugin) | 2,213 | 4,133 |
+| [doctorhetfield-cmd/simpleui.koplugin](https://github.com/doctorhetfield-cmd/simpleui.koplugin) | 2,215 | 4,133 |
 | [OpenLoco/OpenLoco](https://github.com/OpenLoco/OpenLoco) | 1,984 | 6,635 |
 | [WiVRn/WiVRn](https://github.com/WiVRn/WiVRn) | 1,905 | 2,004 |
-| [OWASP/threat-dragon](https://github.com/OWASP/threat-dragon) | 1,714 | 1,472 |
+| [OWASP/threat-dragon](https://github.com/OWASP/threat-dragon) | 1,715 | 1,472 |
 | [ifmeorg/ifme](https://github.com/ifmeorg/ifme) | 1,652 | 4,300 |
 | [lissy93/domain-locker](https://github.com/lissy93/domain-locker) | 1,576 | 874 |
-| [eddyizm/tempus](https://github.com/eddyizm/tempus) | 1,470 | 3,924 |
-| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,355 | 19,053 |
+| [eddyizm/tempus](https://github.com/eddyizm/tempus) | 1,471 | 3,924 |
+| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,357 | 19,053 |
 | [Seafoam-Labs/Shelly-ALPM](https://github.com/Seafoam-Labs/Shelly-ALPM) | 1,311 | 1,893 |
 | [apexcharts/Blazor-ApexCharts](https://github.com/apexcharts/Blazor-ApexCharts) | 1,055 | 57 |
 | [javedh-dev/tracktor](https://github.com/javedh-dev/tracktor) | 1,051 | 3,049 |
 | [ShadowBlip/OpenGamepadUI](https://github.com/ShadowBlip/OpenGamepadUI) | 1,015 | 586 |
 | [mpvRex/REX-Player](https://github.com/mpvRex/REX-Player) | 960 | 5,250 |
-| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 942 | 16,599 |
-| [Kesomannen/gale](https://github.com/Kesomannen/gale) | 878 | 2,108 |
+| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 943 | 16,599 |
 | [rustdesk/doc.rustdesk.com](https://github.com/rustdesk/doc.rustdesk.com) | 840 | 148 |
-| [atbc-org/Adaptive-Tab-Bar-Colour](https://github.com/atbc-org/Adaptive-Tab-Bar-Colour) | 833 | 726 |
 | [FreshRSS/Extensions](https://github.com/FreshRSS/Extensions) | 755 | 180 |
-| [spruceUI/spruceOS](https://github.com/spruceUI/spruceOS) | 750 | 312 |
 | [akashdh11/skystream](https://github.com/akashdh11/skystream) | 745 | 3,704 |
 | [cfgnunes/nautilus-scripts](https://github.com/cfgnunes/nautilus-scripts) | 719 | 2,046 |
 | [omer-faruq/appstore.koplugin](https://github.com/omer-faruq/appstore.koplugin) | 711 | 1,522 |
 | [ScratchEverywhere/ScratchEverywhere](https://github.com/ScratchEverywhere/ScratchEverywhere) | 547 | 495 |
 | [meshtastic/device-ui](https://github.com/meshtastic/device-ui) | 507 | 18,128 |
-| [maplibre/navara](https://github.com/maplibre/navara) | 490 | 643 |
+| [maplibre/navara](https://github.com/maplibre/navara) | 491 | 643 |
 | [openMF/web-app](https://github.com/openMF/web-app) | 406 | 25,756 |
 | [DoluTattoo/dolu_tool](https://github.com/DoluTattoo/dolu_tool) | 296 | 665 |
 | [hackclub/site](https://github.com/hackclub/site) | 291 | 8,042 |
@@ -77,7 +74,7 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 | [ChamesBont/compact-team-tracker-card](https://github.com/ChamesBont/compact-team-tracker-card) | 4 | 173 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-92 merged pull requests into 72 projects carrying 1,147,717 stars in total, 410,190 words of Azerbaijani.
+89 merged pull requests into 69 projects carrying 1,145,463 stars in total, 407,044 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
