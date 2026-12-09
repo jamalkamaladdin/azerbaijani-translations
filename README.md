@@ -4,44 +4,30 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) | 163,125 | 4,359 |
-| [langgenius/dify](https://github.com/langgenius/dify) | 162,616 | 26,795 |
-| [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 148,313 | 2,753 |
-| [2dust/v2rayN](https://github.com/2dust/v2rayN) | 122,369 | 3,439 |
-| [neovim/neovim](https://github.com/neovim/neovim) | 104,374 | 11,632 |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,295 | 17,189 |
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 34,979 | 130 |
-| [wg-easy/wg-easy](https://github.com/wg-easy/wg-easy) | 27,703 | 1,340 |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,177 | 21 |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162,683 | 26,795 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,332 | 17,189 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 34,987 | 130 |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,183 | 21 |
 | [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,290 | 128 |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,641 | 1,939 |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,644 | 68 |
 | [faker-js/faker](https://github.com/faker-js/faker) | 15,576 | 1,647 |
-| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,582 | 40,764 |
-| [usekaneo/kaneo](https://github.com/usekaneo/kaneo) | 10,002 | 6,240 |
-| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,276 | 33,637 |
-| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,350 | 14,274 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,103 | 1,249 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,089 | 3,825 |
-| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 7,994 | 5,838 |
-| [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 7,007 | 9,488 |
-| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,753 | 839 |
-| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,650 | 6,397 |
-| [filegator/filegator](https://github.com/filegator/filegator) | 3,095 | 175 |
-| [reisxd/TizenTube](https://github.com/reisxd/TizenTube) | 2,649 | 680 |
-| [WiVRn/WiVRn](https://github.com/WiVRn/WiVRn) | 1,910 | 2,004 |
+| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,585 | 1,903 |
+| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,285 | 33,637 |
+| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,356 | 14,274 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,125 | 36 |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,101 | 3,825 |
+| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 7,995 | 5,838 |
+| [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 7,008 | 9,488 |
+| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,756 | 839 |
+| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,656 | 6,397 |
+| [filegator/filegator](https://github.com/filegator/filegator) | 3,096 | 175 |
+| [reisxd/TizenTube](https://github.com/reisxd/TizenTube) | 2,651 | 680 |
 | [lissy93/domain-locker](https://github.com/lissy93/domain-locker) | 1,575 | 874 |
-| [eddyizm/tempus](https://github.com/eddyizm/tempus) | 1,474 | 3,924 |
-| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,369 | 19,053 |
-| [Seafoam-Labs/Shelly-ALPM](https://github.com/Seafoam-Labs/Shelly-ALPM) | 1,319 | 1,893 |
-| [apexcharts/Blazor-ApexCharts](https://github.com/apexcharts/Blazor-ApexCharts) | 1,055 | 57 |
-| [ShadowBlip/OpenGamepadUI](https://github.com/ShadowBlip/OpenGamepadUI) | 1,015 | 586 |
-| [mpvRex/REX-Player](https://github.com/mpvRex/REX-Player) | 972 | 5,250 |
-| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 944 | 16,599 |
-| [rustdesk/doc.rustdesk.com](https://github.com/rustdesk/doc.rustdesk.com) | 841 | 148 |
+| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,377 | 19,053 |
+| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 945 | 16,599 |
+| [rustdesk/doc.rustdesk.com](https://github.com/rustdesk/doc.rustdesk.com) | 842 | 148 |
 | [FreshRSS/Extensions](https://github.com/FreshRSS/Extensions) | 756 | 180 |
 | [cfgnunes/nautilus-scripts](https://github.com/cfgnunes/nautilus-scripts) | 720 | 2,046 |
-| [omer-faruq/appstore.koplugin](https://github.com/omer-faruq/appstore.koplugin) | 714 | 1,522 |
-| [ScratchEverywhere/ScratchEverywhere](https://github.com/ScratchEverywhere/ScratchEverywhere) | 547 | 495 |
 | [maplibre/navara](https://github.com/maplibre/navara) | 491 | 643 |
 | [openMF/web-app](https://github.com/openMF/web-app) | 406 | 25,756 |
 | [DoluTattoo/dolu_tool](https://github.com/DoluTattoo/dolu_tool) | 297 | 665 |
@@ -49,18 +35,17 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 | [alefragnani/vscode-language-pascal](https://github.com/alefragnani/vscode-language-pascal) | 277 | 327 |
 | [vmkspv/lenspect](https://github.com/vmkspv/lenspect) | 205 | 580 |
 | [alefragnani/vscode-numbered-bookmarks](https://github.com/alefragnani/vscode-numbered-bookmarks) | 178 | 710 |
-| [Hotaro26/gabi](https://github.com/Hotaro26/gabi) | 121 | 302 |
+| [Hotaro26/gabi](https://github.com/Hotaro26/gabi) | 122 | 302 |
 | [geopython/GeoHealthCheck](https://github.com/geopython/GeoHealthCheck) | 94 | 408 |
 | [vmkspv/netsleuth](https://github.com/vmkspv/netsleuth) | 57 | 353 |
 | [alefragnani/vscode-separators](https://github.com/alefragnani/vscode-separators) | 55 | 645 |
 | [alefragnani/vscode-pascal-formatter](https://github.com/alefragnani/vscode-pascal-formatter) | 40 | 597 |
-| [alefragnani/vscode-read-only-indicator](https://github.com/alefragnani/vscode-read-only-indicator) | 31 | 143 |
 | [Ezzenix/ChatAnimation](https://github.com/Ezzenix/ChatAnimation) | 16 | 22 |
 | [team-abnormals/pet-cemetery](https://github.com/team-abnormals/pet-cemetery) | 8 | 94 |
 | [ChamesBont/compact-team-tracker-card](https://github.com/ChamesBont/compact-team-tracker-card) | 4 | 173 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-75 merged pull requests into 55 projects carrying 1,053,792 stars in total, 291,030 words of Azerbaijani.
+57 merged pull requests into 40 projects carrying 469,067 stars in total, 203,448 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
@@ -134,4 +119,4 @@ Nothing here is typed by hand, so the numbers stay in step with GitHub.
 The word count is taken from the added lines of each merged pull request, counting the
 translated text and leaving out keys, placeholders and markup.
 
-Last updated: 2026-12-08
+Last updated: 2026-12-09
