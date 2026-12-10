@@ -4,36 +4,34 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [langgenius/dify](https://github.com/langgenius/dify) | 162,736 | 26,795 |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,370 | 17,189 |
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 34,992 | 130 |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,187 | 21 |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162,777 | 26,795 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,409 | 17,189 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 34,996 | 130 |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,189 | 21 |
 | [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,288 | 128 |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,645 | 68 |
-| [faker-js/faker](https://github.com/faker-js/faker) | 15,576 | 1,647 |
-| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,591 | 1,903 |
-| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,292 | 33,637 |
-| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,371 | 14,274 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,141 | 36 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,109 | 3,825 |
-| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 8,000 | 5,838 |
-| [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 7,010 | 9,488 |
-| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,761 | 839 |
-| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,666 | 6,397 |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,649 | 68 |
+| [faker-js/faker](https://github.com/faker-js/faker) | 15,577 | 1,647 |
+| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,596 | 1,903 |
+| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,306 | 33,637 |
+| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,382 | 14,274 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,161 | 36 |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,122 | 3,825 |
+| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 8,003 | 5,838 |
+| [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 7,013 | 9,488 |
+| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,763 | 839 |
+| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,675 | 6,397 |
 | [filegator/filegator](https://github.com/filegator/filegator) | 3,098 | 175 |
-| [reisxd/TizenTube](https://github.com/reisxd/TizenTube) | 2,655 | 680 |
+| [reisxd/TizenTube](https://github.com/reisxd/TizenTube) | 2,656 | 680 |
 | [lissy93/domain-locker](https://github.com/lissy93/domain-locker) | 1,574 | 874 |
-| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,384 | 19,053 |
-| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 947 | 16,599 |
+| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,390 | 19,053 |
+| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 948 | 16,599 |
 | [cfgnunes/nautilus-scripts](https://github.com/cfgnunes/nautilus-scripts) | 720 | 2,046 |
-| [maplibre/navara](https://github.com/maplibre/navara) | 492 | 643 |
-| [openMF/web-app](https://github.com/openMF/web-app) | 406 | 25,756 |
+| [maplibre/navara](https://github.com/maplibre/navara) | 493 | 643 |
+| [openMF/web-app](https://github.com/openMF/web-app) | 407 | 25,756 |
 | [DoluTattoo/dolu_tool](https://github.com/DoluTattoo/dolu_tool) | 297 | 665 |
 | [hackclub/site](https://github.com/hackclub/site) | 293 | 8,042 |
-| [alefragnani/vscode-language-pascal](https://github.com/alefragnani/vscode-language-pascal) | 277 | 327 |
 | [vmkspv/lenspect](https://github.com/vmkspv/lenspect) | 205 | 580 |
-| [alefragnani/vscode-numbered-bookmarks](https://github.com/alefragnani/vscode-numbered-bookmarks) | 178 | 710 |
-| [Hotaro26/gabi](https://github.com/Hotaro26/gabi) | 123 | 302 |
+| [Hotaro26/gabi](https://github.com/Hotaro26/gabi) | 124 | 302 |
 | [geopython/GeoHealthCheck](https://github.com/geopython/GeoHealthCheck) | 94 | 408 |
 | [vmkspv/netsleuth](https://github.com/vmkspv/netsleuth) | 57 | 353 |
 | [Ezzenix/ChatAnimation](https://github.com/Ezzenix/ChatAnimation) | 16 | 22 |
@@ -41,7 +39,7 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 | [ChamesBont/compact-team-tracker-card](https://github.com/ChamesBont/compact-team-tracker-card) | 4 | 173 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-53 merged pull requests into 36 projects carrying 467,563 stars in total, 201,878 words of Azerbaijani.
+51 merged pull requests into 34 projects carrying 467,290 stars in total, 200,841 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
@@ -115,4 +113,4 @@ Nothing here is typed by hand, so the numbers stay in step with GitHub.
 The word count is taken from the added lines of each merged pull request, counting the
 translated text and leaving out keys, placeholders and markup.
 
-Last updated: 2026-12-09
+Last updated: 2026-12-10
