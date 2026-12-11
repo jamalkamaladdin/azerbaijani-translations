@@ -4,26 +4,25 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [langgenius/dify](https://github.com/langgenius/dify) | 162,803 | 26,795 |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,424 | 17,189 |
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,003 | 130 |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,195 | 21 |
-| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,287 | 128 |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,649 | 68 |
-| [faker-js/faker](https://github.com/faker-js/faker) | 15,577 | 1,647 |
-| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,603 | 1,903 |
-| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,312 | 33,637 |
-| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,386 | 14,274 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,172 | 36 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,130 | 3,825 |
-| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 8,005 | 5,838 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,436 | 17,189 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,007 | 130 |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,197 | 21 |
+| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,289 | 128 |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,648 | 68 |
+| [faker-js/faker](https://github.com/faker-js/faker) | 15,577 | 1,519 |
+| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,605 | 1,903 |
+| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,315 | 33,637 |
+| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,390 | 14,274 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,179 | 36 |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,135 | 3,825 |
+| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 8,006 | 5,838 |
 | [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 7,015 | 9,488 |
-| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,763 | 839 |
-| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,681 | 6,397 |
+| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,765 | 839 |
+| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,682 | 6,397 |
 | [filegator/filegator](https://github.com/filegator/filegator) | 3,099 | 175 |
-| [reisxd/TizenTube](https://github.com/reisxd/TizenTube) | 2,655 | 680 |
-| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,390 | 19,053 |
-| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 949 | 16,599 |
+| [reisxd/TizenTube](https://github.com/reisxd/TizenTube) | 2,657 | 680 |
+| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,391 | 19,053 |
+| [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 950 | 16,599 |
 | [cfgnunes/nautilus-scripts](https://github.com/cfgnunes/nautilus-scripts) | 720 | 2,046 |
 | [maplibre/navara](https://github.com/maplibre/navara) | 494 | 6 |
 | [openMF/web-app](https://github.com/openMF/web-app) | 407 | 25,756 |
@@ -38,7 +37,7 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 | [ChamesBont/compact-team-tracker-card](https://github.com/ChamesBont/compact-team-tracker-card) | 4 | 173 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-49 merged pull requests into 33 projects carrying 465,817 stars in total, 199,330 words of Azerbaijani.
+47 merged pull requests into 32 projects carrying 303,062 stars in total, 172,407 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
