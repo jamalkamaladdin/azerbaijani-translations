@@ -4,24 +4,22 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,436 | 17,189 |
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,007 | 130 |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,197 | 21 |
-| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,289 | 128 |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,648 | 68 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,449 | 17,189 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,011 | 130 |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,198 | 21 |
+| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,288 | 128 |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,647 | 68 |
 | [faker-js/faker](https://github.com/faker-js/faker) | 15,577 | 1,519 |
-| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,605 | 1,903 |
-| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,315 | 33,637 |
-| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,390 | 14,274 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,179 | 36 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,135 | 3,825 |
-| [dequelabs/axe-core](https://github.com/dequelabs/axe-core) | 8,006 | 5,838 |
-| [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 7,015 | 9,488 |
-| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,765 | 839 |
-| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,682 | 6,397 |
+| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,608 | 1,903 |
+| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,316 | 33,637 |
+| [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | 8,392 | 14,274 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,190 | 36 |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,140 | 3,825 |
+| [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 7,019 | 9,488 |
+| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,764 | 839 |
+| [kenn-io/agentsview](https://github.com/kenn-io/agentsview) | 6,685 | 6,397 |
 | [filegator/filegator](https://github.com/filegator/filegator) | 3,099 | 175 |
-| [reisxd/TizenTube](https://github.com/reisxd/TizenTube) | 2,657 | 680 |
-| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,391 | 19,053 |
+| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,393 | 19,053 |
 | [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 950 | 16,599 |
 | [cfgnunes/nautilus-scripts](https://github.com/cfgnunes/nautilus-scripts) | 720 | 2,046 |
 | [maplibre/navara](https://github.com/maplibre/navara) | 494 | 6 |
@@ -31,13 +29,13 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 | [vmkspv/lenspect](https://github.com/vmkspv/lenspect) | 205 | 580 |
 | [Hotaro26/gabi](https://github.com/Hotaro26/gabi) | 124 | 302 |
 | [geopython/GeoHealthCheck](https://github.com/geopython/GeoHealthCheck) | 94 | 408 |
-| [vmkspv/netsleuth](https://github.com/vmkspv/netsleuth) | 57 | 353 |
+| [vmkspv/netsleuth](https://github.com/vmkspv/netsleuth) | 57 | 383 |
 | [Ezzenix/ChatAnimation](https://github.com/Ezzenix/ChatAnimation) | 16 | 22 |
 | [team-abnormals/pet-cemetery](https://github.com/team-abnormals/pet-cemetery) | 8 | 94 |
 | [ChamesBont/compact-team-tracker-card](https://github.com/ChamesBont/compact-team-tracker-card) | 4 | 173 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-47 merged pull requests into 32 projects carrying 303,062 stars in total, 172,407 words of Azerbaijani.
+46 merged pull requests into 30 projects carrying 292,445 stars in total, 165,919 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
