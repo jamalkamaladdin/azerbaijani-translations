@@ -4,16 +4,15 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,463 | 17,189 |
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,017 | 130 |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,202 | 21 |
-| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,290 | 128 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,019 | 130 |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,203 | 21 |
+| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,291 | 128 |
 | [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,647 | 68 |
-| [faker-js/faker](https://github.com/faker-js/faker) | 15,577 | 1,519 |
-| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,610 | 1,903 |
+| [faker-js/faker](https://github.com/faker-js/faker) | 15,578 | 1,519 |
+| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,612 | 1,903 |
 | [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,316 | 33,637 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,206 | 36 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,147 | 214 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,214 | 36 |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,150 | 214 |
 | [cfgnunes/nautilus-scripts](https://github.com/cfgnunes/nautilus-scripts) | 720 | 2,046 |
 | [maplibre/navara](https://github.com/maplibre/navara) | 494 | 6 |
 | [openMF/web-app](https://github.com/openMF/web-app) | 407 | 1,197 |
@@ -28,7 +27,7 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 | [ChamesBont/compact-team-tracker-card](https://github.com/ChamesBont/compact-team-tracker-card) | 4 | 173 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-36 merged pull requests into 23 projects carrying 258,194 stars in total, 64,367 words of Azerbaijani.
+35 merged pull requests into 22 projects carrying 162,749 stars in total, 47,178 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
