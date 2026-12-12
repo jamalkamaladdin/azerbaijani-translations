@@ -4,26 +4,22 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,448 | 17,189 |
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,012 | 130 |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95,454 | 17,189 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,016 | 130 |
 | [lissy93/dashy](https://github.com/lissy93/dashy) | 27,199 | 21 |
-| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,289 | 128 |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,648 | 68 |
+| [MagicMirrorOrg/MagicMirror](https://github.com/MagicMirrorOrg/MagicMirror) | 24,290 | 128 |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,647 | 68 |
 | [faker-js/faker](https://github.com/faker-js/faker) | 15,577 | 1,519 |
-| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,609 | 1,903 |
-| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,314 | 33,637 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,195 | 36 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,143 | 214 |
-| [internetarchive/openlibrary](https://github.com/internetarchive/openlibrary) | 7,019 | 9,488 |
-| [sharpemu/sharpemu](https://github.com/sharpemu/sharpemu) | 6,761 | 839 |
-| [filegator/filegator](https://github.com/filegator/filegator) | 3,098 | 175 |
-| [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,394 | 19,053 |
+| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,610 | 1,903 |
+| [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,315 | 33,637 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,198 | 36 |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,144 | 214 |
 | [sugarlabs/musicblocks](https://github.com/sugarlabs/musicblocks) | 951 | 16,599 |
 | [cfgnunes/nautilus-scripts](https://github.com/cfgnunes/nautilus-scripts) | 720 | 2,046 |
 | [maplibre/navara](https://github.com/maplibre/navara) | 494 | 6 |
 | [openMF/web-app](https://github.com/openMF/web-app) | 407 | 25,756 |
 | [DoluTattoo/dolu_tool](https://github.com/DoluTattoo/dolu_tool) | 297 | 665 |
-| [hackclub/site](https://github.com/hackclub/site) | 293 | 8,042 |
+| [hackclub/site](https://github.com/hackclub/site) | 293 | 1,485 |
 | [vmkspv/lenspect](https://github.com/vmkspv/lenspect) | 205 | 580 |
 | [Hotaro26/gabi](https://github.com/Hotaro26/gabi) | 124 | 302 |
 | [geopython/GeoHealthCheck](https://github.com/geopython/GeoHealthCheck) | 94 | 408 |
@@ -33,7 +29,7 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 | [ChamesBont/compact-team-tracker-card](https://github.com/ChamesBont/compact-team-tracker-card) | 4 | 173 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-43 merged pull requests into 28 projects carrying 277,376 stars in total, 141,637 words of Azerbaijani.
+38 merged pull requests into 24 projects carrying 259,120 stars in total, 105,525 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
@@ -107,4 +103,4 @@ Nothing here is typed by hand, so the numbers stay in step with GitHub.
 The word count is taken from the added lines of each merged pull request, counting the
 translated text and leaving out keys, placeholders and markup.
 
-Last updated: 2026-12-11
+Last updated: 2026-12-12
