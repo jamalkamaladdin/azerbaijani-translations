@@ -4,28 +4,23 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,035 | 130 |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,204 | 21 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,037 | 130 |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,205 | 21 |
 | [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,649 | 68 |
 | [faker-js/faker](https://github.com/faker-js/faker) | 15,580 | 1,519 |
-| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,616 | 1,903 |
+| [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,617 | 1,903 |
 | [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | 9,323 | 33,637 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,248 | 36 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,166 | 214 |
-| [cfgnunes/nautilus-scripts](https://github.com/cfgnunes/nautilus-scripts) | 721 | 2,046 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,251 | 36 |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,171 | 214 |
 | [maplibre/navara](https://github.com/maplibre/navara) | 495 | 6 |
 | [openMF/web-app](https://github.com/openMF/web-app) | 408 | 1,197 |
 | [DoluTattoo/dolu_tool](https://github.com/DoluTattoo/dolu_tool) | 297 | 185 |
 | [hackclub/site](https://github.com/hackclub/site) | 293 | 1,485 |
-| [vmkspv/lenspect](https://github.com/vmkspv/lenspect) | 205 | 580 |
 | [Hotaro26/gabi](https://github.com/Hotaro26/gabi) | 128 | 302 |
-| [geopython/GeoHealthCheck](https://github.com/geopython/GeoHealthCheck) | 94 | 408 |
-| [vmkspv/netsleuth](https://github.com/vmkspv/netsleuth) | 57 | 383 |
-| [team-abnormals/pet-cemetery](https://github.com/team-abnormals/pet-cemetery) | 8 | 94 |
-| [ChamesBont/compact-team-tracker-card](https://github.com/ChamesBont/compact-team-tracker-card) | 4 | 173 |
+| [vmkspv/netsleuth](https://github.com/vmkspv/netsleuth) | 57 | 30 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-32 merged pull requests into 20 projects carrying 138,531 stars in total, 46,548 words of Azerbaijani.
+26 merged pull requests into 15 projects carrying 137,511 stars in total, 42,894 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
@@ -99,4 +94,4 @@ Nothing here is typed by hand, so the numbers stay in step with GitHub.
 The word count is taken from the added lines of each merged pull request, counting the
 translated text and leaving out keys, placeholders and markup.
 
-Last updated: 2026-12-13
+Last updated: 2026-12-14
