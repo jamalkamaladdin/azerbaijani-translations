@@ -5,7 +5,7 @@
     "number": 6080,
     "title": "Update Azerbaijani translations",
     "url": "https://github.com/NginxProxyManager/nginx-proxy-manager/pull/6080",
-    "stars": 35046,
+    "stars": 35049,
     "description": "Docker container for managing Nginx proxy hosts with a simple, powerful interface",
     "merged_at": "2026-11-25",
     "additions": 69,
@@ -156,19 +156,6 @@
     "words": 174
   },
   {
-    "owner": "faker-js",
-    "repo": "faker",
-    "number": 4134,
-    "title": "feat(locale): add music data for az",
-    "url": "https://github.com/faker-js/faker/pull/4134",
-    "stars": 15580,
-    "description": "Generate massive amounts of fake data in the browser and node.js",
-    "merged_at": "2026-10-20",
-    "additions": 149,
-    "files": 7,
-    "words": 239
-  },
-  {
     "owner": "darktable-org",
     "repo": "darktable",
     "number": 22543,
@@ -187,7 +174,7 @@
     "number": 211,
     "title": "Update Azerbaijani translation for Classic",
     "url": "https://github.com/builtbybel/FluentCleaner/pull/211",
-    "stars": 8268,
+    "stars": 8272,
     "description": "A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everything before it's gone.",
     "merged_at": "2026-11-05",
     "additions": 4,
@@ -200,7 +187,7 @@
     "number": 3012,
     "title": "Translation: Update az-az.json",
     "url": "https://github.com/Acode-Foundation/Acode/pull/3012",
-    "stars": 8179,
+    "stars": 8183,
     "description": "Acode - powerful text/code editor for android/ios",
     "merged_at": "2026-11-09",
     "additions": 24,
@@ -232,19 +219,6 @@
     "additions": 6,
     "files": 1,
     "words": 53
-  },
-  {
-    "owner": "openMF",
-    "repo": "web-app",
-    "number": 4097,
-    "title": "feat(i18n): update Azerbaijani (az) translations",
-    "url": "https://github.com/openMF/web-app/pull/4097",
-    "stars": 408,
-    "description": "Mifos X Web App is the Web-UI component of Mifos X. It currently uses Apache Fineract as the backend and leverages the popular Angular framework.  Main Branch is the latest Stable Release, Dev should be used for all development ahead of release.",
-    "merged_at": "2026-10-08",
-    "additions": 233,
-    "files": 1,
-    "words": 1144
   },
   {
     "owner": "DoluTattoo",

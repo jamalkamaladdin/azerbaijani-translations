@@ -4,21 +4,21 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,046 | 130 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,049 | 130 |
 | [lissy93/dashy](https://github.com/lissy93/dashy) | 27,217 | 21 |
 | [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,651 | 68 |
-| [faker-js/faker](https://github.com/faker-js/faker) | 15,580 | 1,170 |
+| [faker-js/faker](https://github.com/faker-js/faker) | 15,580 | 931 |
 | [darktable-org/darktable](https://github.com/darktable-org/darktable) | 13,624 | 1,903 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,268 | 36 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,179 | 214 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,272 | 36 |
+| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,183 | 214 |
 | [maplibre/navara](https://github.com/maplibre/navara) | 495 | 6 |
-| [openMF/web-app](https://github.com/openMF/web-app) | 408 | 1,197 |
+| [openMF/web-app](https://github.com/openMF/web-app) | 408 | 53 |
 | [DoluTattoo/dolu_tool](https://github.com/DoluTattoo/dolu_tool) | 297 | 185 |
 | [hackclub/site](https://github.com/hackclub/site) | 294 | 1,485 |
 | [vmkspv/netsleuth](https://github.com/vmkspv/netsleuth) | 57 | 30 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-23 merged pull requests into 13 projects carrying 128,116 stars in total, 8,606 words of Azerbaijani.
+21 merged pull requests into 13 projects carrying 128,127 stars in total, 7,223 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
