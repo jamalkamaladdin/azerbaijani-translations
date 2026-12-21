@@ -4,19 +4,18 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,076 | 130 |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,241 | 21 |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,665 | 68 |
-| [faker-js/faker](https://github.com/faker-js/faker) | 15,583 | 247 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,377 | 36 |
-| [Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode) | 8,254 | 214 |
-| [maplibre/navara](https://github.com/maplibre/navara) | 498 | 6 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,085 | 130 |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,253 | 21 |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,669 | 68 |
+| [faker-js/faker](https://github.com/faker-js/faker) | 15,586 | 128 |
+| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,455 | 36 |
+| [maplibre/navara](https://github.com/maplibre/navara) | 499 | 6 |
 | [DoluTattoo/dolu_tool](https://github.com/DoluTattoo/dolu_tool) | 297 | 185 |
 | [hackclub/site](https://github.com/hackclub/site) | 294 | 1,485 |
 | [vmkspv/netsleuth](https://github.com/vmkspv/netsleuth) | 56 | 30 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-14 merged pull requests into 11 projects carrying 114,341 stars in total, 4,583 words of Azerbaijani.
+12 merged pull requests into 10 projects carrying 106,194 stars in total, 4,250 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
@@ -90,4 +89,4 @@ Nothing here is typed by hand, so the numbers stay in step with GitHub.
 The word count is taken from the added lines of each merged pull request, counting the
 translated text and leaving out keys, placeholders and markup.
 
-Last updated: 2026-12-19
+Last updated: 2026-12-21
