@@ -4,18 +4,17 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,085 | 130 |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,253 | 21 |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,669 | 68 |
-| [faker-js/faker](https://github.com/faker-js/faker) | 15,586 | 128 |
-| [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | 8,455 | 36 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,086 | 130 |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,255 | 21 |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,670 | 68 |
+| [faker-js/faker](https://github.com/faker-js/faker) | 15,586 | 32 |
 | [maplibre/navara](https://github.com/maplibre/navara) | 499 | 6 |
 | [DoluTattoo/dolu_tool](https://github.com/DoluTattoo/dolu_tool) | 297 | 185 |
 | [hackclub/site](https://github.com/hackclub/site) | 294 | 1,485 |
 | [vmkspv/netsleuth](https://github.com/vmkspv/netsleuth) | 56 | 30 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-12 merged pull requests into 10 projects carrying 106,194 stars in total, 4,250 words of Azerbaijani.
+10 merged pull requests into 9 projects carrying 97,743 stars in total, 4,118 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
