@@ -4,16 +4,16 @@ Azerbaijani (az) locale files I wrote and got merged into open source projects.
 
 | Project | Stars | Words |
 |---|---:|---:|
-| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,096 | 130 |
-| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,272 | 21 |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,673 | 68 |
-| [maplibre/navara](https://github.com/maplibre/navara) | 503 | 6 |
+| [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) | 35,132 | 130 |
+| [lissy93/dashy](https://github.com/lissy93/dashy) | 27,329 | 21 |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18,701 | 68 |
+| [maplibre/navara](https://github.com/maplibre/navara) | 509 | 6 |
 | [DoluTattoo/dolu_tool](https://github.com/DoluTattoo/dolu_tool) | 297 | 185 |
-| [hackclub/site](https://github.com/hackclub/site) | 294 | 1,485 |
+| [hackclub/site](https://github.com/hackclub/site) | 297 | 1,485 |
 | [vmkspv/netsleuth](https://github.com/vmkspv/netsleuth) | 56 | 30 |
 | [BERC-Partners/aitutor](https://github.com/BERC-Partners/aitutor) | 0 | 2,161 |
 
-8 merged pull requests into 8 projects carrying 82,191 stars in total, 4,086 words of Azerbaijani.
+8 merged pull requests into 8 projects carrying 82,321 stars in total, 4,086 words of Azerbaijani.
 
 <!-- azterm:start -->
 ## azterm: Azerbaijani software terminology
@@ -87,4 +87,4 @@ Nothing here is typed by hand, so the numbers stay in step with GitHub.
 The word count is taken from the added lines of each merged pull request, counting the
 translated text and leaving out keys, placeholders and markup.
 
-Last updated: 2026-12-23
+Last updated: 2026-12-30
